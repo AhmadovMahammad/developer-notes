@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "7bJiKANIZKQ=",
+  "success": true,
+  "projectFilePath": "/home/ahmadov-mahammad/repos/studying/developer-notes/common-sense-to-dsa/SolutionChapter11/SolutionChapter11.csproj",
+  "expectedPackageFiles": [
+    "/home/ahmadov-mahammad/.nuget/packages/microsoft.netcore.app.ref/8.0.25/microsoft.netcore.app.ref.8.0.25.nupkg.sha512",
+    "/home/ahmadov-mahammad/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.25/microsoft.aspnetcore.app.ref.8.0.25.nupkg.sha512",
+    "/home/ahmadov-mahammad/.nuget/packages/microsoft.netcore.app.host.linux-x64/8.0.25/microsoft.netcore.app.host.linux-x64.8.0.25.nupkg.sha512"
+  ],
+  "logs": []
+}
