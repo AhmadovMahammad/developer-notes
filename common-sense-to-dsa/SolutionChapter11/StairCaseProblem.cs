@@ -12,36 +12,69 @@ public class StairCaseProblem
         };
     }
 
+    /*
+     * n = 4
+     *
+     * Initial:
+     * Stack: [(0, [])]
+     *
+     * Pop (0, [])
+     * Push:
+     *   (1, [1])
+     *   (2, [2])
+     *   (3, [3])
+     *
+     * Stack
+     *   (3, [3])
+     *   (2, [2])
+     *   (1, [1])
+     *
+     * Pop (3, [3])
+     * Push:
+     *   (4, [3, 1])
+     *   (5, [3, 2])
+     *   (6, [3, 3])
+     *
+     * Stack:
+     *   (6, [3, 3])
+     *   (5, [3, 2])
+     *   (4, [3, 1])
+     *   (2, [2])
+     *   (1, [1])
+     *
+     * Pop (6, [3, 3]) -> sum > 4, discard
+     * Pop (5, [3, 2]) -> sum > 4, discard
+     * Pop (4, [3, 1]) -> sum == 4, add [3, 1] to results
+     */
+
     public List<List<int>> StairCasePaths(int n)
     {
-        List<List<int>> results = [];
+        List<List<int>> paths = [];
 
-        Stack<ValueTuple<int, List<int>>> stack = new Stack<ValueTuple<int, List<int>>>();
+        Stack<(int Sum, List<int> Paths)> stack = new Stack<(int Sum, List<int> Paths)>();
 
-        stack.Push(new ValueTuple<int, List<int>>(0, []));
+        stack.Push((0, []));
 
-        while (stack.Count != 0)
+        while (stack.Count > 0)
         {
-            (int sum, List<int> paths) = stack.Pop();
+            (int sum, List<int> oldPaths) = stack.Pop();
 
             if (sum == n)
             {
-                results.Add(paths);
+                paths.Add(oldPaths);
             }
             else if (sum < n)
             {
                 for (int i = 1; i <= 3; i++)
                 {
-                    List<int> newPaths = [..paths, i];
+                    List<int> newPaths = [..oldPaths, i];
 
-                    ValueTuple<int, List<int>> newTuple = new ValueTuple<int, List<int>>(sum + i, newPaths);
-
-                    stack.Push(newTuple);
+                    stack.Push((sum + i, newPaths));
                 }
             }
         }
 
-        return results;
+        return paths;
     }
 
     /*
