@@ -38,12 +38,26 @@ internal abstract class Program
         //
         // Console.WriteLine(count);
 
+
         // int[] evenNumbersOf = exercises.GetEvenNumbers([3, 2, 1, 4, 5, 2, 8]);
         //
         // Console.WriteLine(string.Join(", ", evenNumbersOf));
 
-        int n = 7;
 
-        Console.WriteLine($"triangular value for element : {n} = {exercises.GetTriangular(n)}");
+        // int n = 7;
+        //
+        // Console.WriteLine($"triangular value for element : {n} = {exercises.GetTriangular(n)}");
+
+
+        // string word = "abcxabcx";
+        //
+        // int index = exercises.IndexOfX(word);
+        //
+        // Console.WriteLine(index);
+
+
+        int uniquePaths = exercises.UniquePaths(3, 7);
+
+        Console.WriteLine(uniquePaths);
     }
 }
