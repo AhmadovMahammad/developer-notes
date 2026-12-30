@@ -19,7 +19,6 @@ internal abstract class Program
         //     Console.WriteLine(string.Join(" ", paths));
         // }
 
-
         // Anagram problem
 
         // AnagramProblem anagramProblem = new AnagramProblem();
@@ -31,7 +30,6 @@ internal abstract class Program
         //     Console.WriteLine(anagram);
         // }
 
-
         // Exercises
 
         Exercises exercises = new Exercises();
@@ -40,9 +38,12 @@ internal abstract class Program
         //
         // Console.WriteLine(count);
 
+        // int[] evenNumbersOf = exercises.GetEvenNumbers([3, 2, 1, 4, 5, 2, 8]);
+        //
+        // Console.WriteLine(string.Join(", ", evenNumbersOf));
 
-        int[] evenNumbersOf = exercises.GetEvenNumbers([3, 2, 1, 4, 5, 2, 8]);
+        int n = 7;
 
-        Console.WriteLine(string.Join(", ", evenNumbersOf));
+        Console.WriteLine($"triangular value for element : {n} = {exercises.GetTriangular(n)}");
     }
 }
